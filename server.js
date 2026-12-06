@@ -19,7 +19,16 @@ app.use(express.urlencoded({ extended: false, limit: "20kb" }));
 app.use(express.static(publicDir, { maxAge: process.env.NODE_ENV === "production" ? "7d" : 0, etag: true }));
 const enquiryLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 8, standardHeaders: "draft-7", legacyHeaders: false, message: { ok: false, message: "Too many enquiries. Please try again later." } });
 const enquiries = []; // Demo only; connect a database before production.
-app.get("/privacy", (_req, res) => res.sendFile(path.join(publicDir, "privacy.html")));\napp.get("/terms", (_req, res) => res.sendFile(path.join(publicDir, "terms.html")));\napp.get("/api/health", (_req, res) => res.json({ ok: true, service: "SMASTA CARE PHARMACY website" }));
+app.get("/privacy", (_req, res) => res.sendFile(path.join(publicDir, "privacy.html")));
+app.get("/terms", (_req, res) => res.sendFile(path.join(publicDir, "terms.html")));
+app.get("/about", (_req, res) => res.sendFile(path.join(publicDir, "about.html")));
+app.get("/services", (_req, res) => res.sendFile(path.join(publicDir, "services.html")));
+app.get("/mission", (_req, res) => res.sendFile(path.join(publicDir, "mission.html")));
+app.get("/community", (_req, res) => res.sendFile(path.join(publicDir, "community.html")));
+app.get("/why-us", (_req, res) => res.sendFile(path.join(publicDir, "why-us.html")));
+app.get("/health-tips", (_req, res) => res.sendFile(path.join(publicDir, "health-tips.html")));
+app.get("/contact", (_req, res) => res.sendFile(path.join(publicDir, "contact.html")));
+app.get("/api/health", (_req, res) => res.json({ ok: true, service: "SMASTA CARE PHARMACY website" }));
 app.post("/api/enquiries", enquiryLimiter, (req, res) => {
   const { name, phone, topic, message } = req.body || {};
   const clean = (v, max) => String(v || "").trim().slice(0, max);
