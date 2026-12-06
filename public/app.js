@@ -12,6 +12,14 @@ if (menuToggle && primaryNav) {
     menuToggle.setAttribute("aria-label", "Open navigation");
   }));
 }
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && primaryNav?.classList.contains("open")) {
+    primaryNav.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+    menuToggle?.setAttribute("aria-label", "Open navigation");
+    menuToggle?.focus();
+  }
+});
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
 const contactForm = document.querySelector("#contactForm");
