@@ -12,7 +12,7 @@ app.use(helmet({ contentSecurityPolicy: { directives: {
   styleSrc: ["'self'", "'unsafe-inline'", "https://fonts.googleapis.com"],
   fontSrc: ["'self'", "https://fonts.gstatic.com", "data:"],
   imgSrc: ["'self'", "data:", "https://images.unsplash.com", "https://plus.unsplash.com"],
-  connectSrc: ["'self'"], objectSrc: ["'none'"], upgradeInsecureRequests: []
+  connectSrc: ["'self'"], frameSrc: ["https://www.google.com"], objectSrc: ["'none'"], upgradeInsecureRequests: []
 }}}));
 app.use(express.json({ limit: "20kb" }));
 app.use(express.urlencoded({ extended: false, limit: "20kb" }));
