@@ -1,6 +1,6 @@
-# SMASTA CARE PHARMACY Website
+# SAMSTA CARE HOME Website
 
-Premium responsive pharmacy website for SMASTA CARE PHARMACY, Chesongoch, Marakwet East, Elgeyo Marakwet County, Kenya.
+Premium responsive care home website for SAMSTA CARE HOME, Chesongoch, Marakwet East, Elgeyo Marakwet County, Kenya.
 
 ## Technology
 - HTML5, CSS3 and vanilla JavaScript
@@ -27,17 +27,17 @@ For production, run `npm start`.
 
 ## Organisation information
 - Vision: Alleviate suffering.
-- Mission areas stated in the supplied SMASTA CARE note: disease screening, treatment services, house-to-house advocacy, a child rescue-centre initiative for ages 0–25 years (as written), support for neglected, abused and orphaned children, and home-based care.
+- Mission areas stated in the supplied SAMSTA CARE note: disease screening, treatment services, house-to-house advocacy, a child rescue-centre initiative for ages 0–25 years (as written), support for neglected, abused and orphaned children, and home-based care.
 - The website presents these as stated mission areas; confirm current programme availability, eligibility and referral arrangements with the organisation before launch.
 
 ## Business details
-- Business: SMASTA CARE PHARMACY
+- Business: SAMSTA CARE HOME
 - Phone / WhatsApp: +254 724 242 185
 - Location: Chesongoch, Marakwet East, Elgeyo Marakwet County, Kenya
 - Email: not supplied
 
 ## Before launch
-Confirm opening hours, the exact map pin, services and product availability with the owner. Replace stock images with approved real pharmacy photos where possible. The enquiry endpoint currently logs submissions in server memory only; connect a persistent database and notification provider before relying on it in production. Review the website content and compliance with applicable Pharmacy and Poisons Board and Kenyan requirements.
+Confirm opening hours, the exact map pin, services and product availability with the owner. Replace stock images with approved real care home photos where possible. The enquiry endpoint currently logs submissions in server memory only; connect a persistent database and notification provider before relying on it in production. Review the website content and compliance with applicable care home and Poisons Board and Kenyan requirements.
 
 ## Image performance
 The website uses resized compressed Unsplash image URLs, prioritizes the hero image, and lazy-loads below-the-fold images. For production, approved images can be converted to WebP/AVIF and served from your own CDN.
