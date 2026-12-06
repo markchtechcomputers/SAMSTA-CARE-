@@ -19,7 +19,7 @@ app.use(express.urlencoded({ extended: false, limit: "20kb" }));
 app.use(express.static(publicDir, { maxAge: process.env.NODE_ENV === "production" ? "7d" : 0, etag: true }));
 const enquiryLimiter = rateLimit({ windowMs: 15 * 60 * 1000, limit: 8, standardHeaders: "draft-7", legacyHeaders: false, message: { ok: false, message: "Too many enquiries. Please try again later." } });
 const enquiries = []; // Demo only; connect a database before production.
-app.get("/api/health", (_req, res) => res.json({ ok: true, service: "SMASTA CARE PHARMACY website" }));
+app.get("/privacy", (_req, res) => res.sendFile(path.join(publicDir, "privacy.html")));\napp.get("/terms", (_req, res) => res.sendFile(path.join(publicDir, "terms.html")));\napp.get("/api/health", (_req, res) => res.json({ ok: true, service: "SMASTA CARE PHARMACY website" }));
 app.post("/api/enquiries", enquiryLimiter, (req, res) => {
   const { name, phone, topic, message } = req.body || {};
   const clean = (v, max) => String(v || "").trim().slice(0, max);
