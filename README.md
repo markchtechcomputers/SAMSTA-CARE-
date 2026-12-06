@@ -1,6 +1,6 @@
-# SAMSTA CARE HOME Website
+# SAMSTA HOME CARE Website
 
-Premium responsive care home website for SAMSTA CARE HOME, Chesongoch, Marakwet East, Elgeyo Marakwet County, Kenya.
+Premium responsive care home website for SAMSTA HOME CARE, Chesongoch, Marakwet East, Elgeyo Marakwet County, Kenya.
 
 ## Technology
 - HTML5, CSS3 and vanilla JavaScript
@@ -27,11 +27,11 @@ For production, run `npm start`.
 
 ## Organisation information
 - Vision: Alleviate suffering.
-- Mission areas stated in the supplied SAMSTA CARE note: disease screening, treatment services, house-to-house advocacy, a child rescue-centre initiative for ages 0–25 years (as written), support for neglected, abused and orphaned children, and home-based care.
+- Mission areas stated in the supplied SAMSTA HOME CARE note: disease screening, treatment services, house-to-house advocacy, a child rescue-centre initiative for ages 0–25 years (as written), support for neglected, abused and orphaned children, and home-based care.
 - The website presents these as stated mission areas; confirm current programme availability, eligibility and referral arrangements with the organisation before launch.
 
 ## Business details
-- Business: SAMSTA CARE HOME
+- Business: SAMSTA HOME CARE
 - Phone / WhatsApp: +254 724 242 185
 - Location: Chesongoch, Marakwet East, Elgeyo Marakwet County, Kenya
 - Email: not supplied
