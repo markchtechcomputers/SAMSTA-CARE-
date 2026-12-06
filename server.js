@@ -28,7 +28,7 @@ app.get("/community", (_req, res) => res.sendFile(path.join(publicDir, "communit
 app.get("/why-us", (_req, res) => res.sendFile(path.join(publicDir, "why-us.html")));
 app.get("/health-tips", (_req, res) => res.sendFile(path.join(publicDir, "health-tips.html")));
 app.get("/contact", (_req, res) => res.sendFile(path.join(publicDir, "contact.html")));
-app.get("/api/health", (_req, res) => res.json({ ok: true, service: "SMASTA CARE PHARMACY website" }));
+app.get("/api/health", (_req, res) => res.json({ ok: true, service: "SAMSTA CARE HOME website" }));
 app.post("/api/enquiries", enquiryLimiter, (req, res) => {
   const { name, phone, topic, message } = req.body || {};
   const clean = (v, max) => String(v || "").trim().slice(0, max);
@@ -39,4 +39,4 @@ app.post("/api/enquiries", enquiryLimiter, (req, res) => {
   return res.status(201).json({ ok: true, message: "Thank you. Your enquiry has been received." });
 });
 app.get("*", (_req, res) => res.sendFile(path.join(publicDir, "index.html")));
-app.listen(PORT, () => console.log(`SMASTA CARE PHARMACY website running at http://localhost:${PORT}`));
+app.listen(PORT, () => console.log(`SAMSTA CARE HOME website running at http://localhost:${PORT}`));
